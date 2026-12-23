@@ -1,0 +1,25 @@
+label,text
+phishing,urgent verify your bank account now or it will be blocked
+phishing,share your OTP to cancel an unauthorized debit
+phishing,click this link to update your KYC immediately
+phishing,account suspended confirm your identity and password
+phishing,claim your refund enter card number and CVV
+phishing,final warning verify your account within 24 hours
+phishing,reply with your UPI PIN to receive money
+phishing,urgent transaction detected click here to stop payment
+phishing,login now to prevent account suspension
+phishing,bank security alert verify credentials at this link
+phishing,send your password to restore access
+phishing,kyc expired update immediately or account blocked
+legitimate,your monthly bank statement is ready in the app
+legitimate,never share your OTP or PIN with anyone
+legitimate,transaction receipt payment successful
+legitimate,account credited with INR 500 via UPI
+legitimate,your bank account was debited by INR 200 at store
+legitimate,your KYC has been updated successfully
+legitimate,weekly team meeting and project schedule
+legitimate,refund processed to your original payment method
+legitimate,your card statement is available for review
+legitimate,security reminder we will never ask for your password
+legitimate,thank you for your recent payment
+legitimate,maintenance notice mobile banking service window

@@ -1,0 +1,45 @@
+<body style="background: white">
+  <pre id="result">Checking</pre>
+  <script>
+    (async () => {
+      for (const w of [1440, 768, 390, 320]) {
+        let f = document.createElement("iframe");
+        f.width = w;
+        f.height = 850;
+        f.src = "/";
+        document.body.append(f);
+        await new Promise((r) => (f.onload = r));
+        let logs = [];
+        for (const p of [
+          "/",
+          "/accounts",
+          "/monitoring",
+          "/threat/2",
+          "/explain/2",
+          "/quantum",
+          "/history",
+          "/analytics",
+          "/settings",
+          "/welcome",
+          "/login",
+          "/register",
+          "/forgot",
+        ]) {
+          f.contentWindow.location.hash = p;
+          await new Promise((r) => setTimeout(r, 180));
+          let doc = f.contentDocument;
+          let width = doc.documentElement.scrollWidth;
+          logs.push(
+            [
+              p,
+              width > w ? width : "OK",
+              doc.querySelector("h1,h2")?.textContent || "FAIL",
+            ].join(" "),
+          );
+        }
+        result.textContent += "\n" + w + " " + logs.join(" | ");
+        f.remove();
+      }
+    })();
+  </script>
+</body>
